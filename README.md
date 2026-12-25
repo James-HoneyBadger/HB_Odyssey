@@ -30,3 +30,5 @@ For development on the physical HP 620LX, including NetBSD, native Windows CE ap
 ## License and third-party terms
 
 Original Odyssey code, scripts, tests and project-authored documentation are available under the [MIT License](LICENSE), copyright (c) 2026 James Temple. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the [provenance audit](docs/AUDIT.md) for retained upstream terms and exclusions. Proprietary firmware, guest images, third-party software and demonstration screenshots are not licensed by the project.
+
+Maintained by James Temple as a personal project; existing copyright and third-party license notices remain in effect.
