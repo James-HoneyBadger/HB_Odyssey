@@ -70,4 +70,4 @@ zlib and libslirp present, SDL3 absent.
 
 ## Project boundary
 
-Physical Jornada qualification is tracked in [HB Wayfarer](https://github.com/HoneyBadgerUniverseLLC/HB_Wayfarer). Emulator guest boot and ROM extraction remain unverified.
+Physical Jornada qualification is tracked in [HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer). Emulator guest boot and ROM extraction remain unverified.

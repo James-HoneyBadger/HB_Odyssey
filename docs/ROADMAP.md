@@ -12,4 +12,4 @@
 - [ ] Review source provenance, ownership, license and all tracked history.
 - [ ] Publish only after owner approval.
 
-Physical hardware milestones and native applications are tracked in [HB Wayfarer](https://github.com/HoneyBadgerUniverseLLC/HB_Wayfarer).
+Physical hardware milestones and native applications are tracked in [HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer).
