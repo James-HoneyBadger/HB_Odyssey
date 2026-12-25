@@ -134,6 +134,6 @@ Scope: restored main at `62f204d` (37 tracked files), its reachable history and 
 - The first-party launcher, tests, assembly/import glue, host scripts and documentation are recorded as project-authored. Separate fetched dependencies retain their own license, including SH3-Emu's bundled notices.
 - The historic screenshots are evidence of actual Windows CE boot and browsing, not part of the source-code license. No proprietary ROM, firmware or disk image appeared in tracked main history. The untracked linux/ research directory in the original checkout was not restored.
 - No matching typical private-key or common GitHub/AWS token patterns were found in the restored main history; this is a limited pattern check, not a guarantee.
-- Owner-approved copyright holder and final source license are a separate decision from public repository visibility. Preserve existing third-party grants and notices regardless of the decision.
+- On December 25, 2026, James Temple confirmed personal ownership of Odyssey's original material and approved an MIT grant. The root [LICENSE](../LICENSE) records that grant. It does not relicense separately identified third-party materials; the full MIT and BSD notices are retained. The approval applies to Odyssey only, and changes no copyright notice in the companion Wayfarer project.
 
 See [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) for source links and retained license texts. Physical safety and compatibility qualification are tracked separately in [ROADMAP.md](ROADMAP.md).

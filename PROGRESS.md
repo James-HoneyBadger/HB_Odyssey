@@ -59,7 +59,7 @@ zlib and libslirp present, SDL3 absent.
 ### Next steps
 
 1. Owner review of [docs/AUDIT.md](docs/AUDIT.md), then decide the project
-   licence (currently "MIT proposed, not approved").
+   licence (MIT was proposed and not yet approved at that time).
 2. Build and exercise the windowed emulator on a host with SDL3.
 3. Run the extractor's `make test` (needs SH3 ELF GCC and PE binutils) to
    re-confirm the PE path on this tree.
@@ -79,3 +79,7 @@ The owner-supplied 620LX ROM reached the Windows CE desktop on Apple silicon. Vi
 ## 2026-12-25 — personal GitHub restoration
 
 The entire main-branch history was reconstructed from local Git objects and verified with git fsck. Both public repositories were restored with owner authorization. The Odyssey host suite passed 38 Python tests, the C host extractor test (0 failures, 256 map calls), and the standalone verifier self-test. No physical device or ROM was accessed in this validation.
+
+### License finalization
+
+James Temple confirmed personal ownership of the original Odyssey material and approved its MIT license. The root LICENSE records that grant; upstream notices and proprietary-material exclusions remain intact.
