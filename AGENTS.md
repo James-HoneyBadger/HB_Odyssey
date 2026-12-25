@@ -1,7 +1,9 @@
 # Agent rules
 
-Local development only until owner explicitly authorizes publication. Never push, create remote repositories, download unauthorized ROMs, modify physical hardware or attach the known-good NetBSD image. Use synthetic fixtures and disposable copies. Distinguish documented physical hardware results from unverified emulator and ROM compatibility. Record evidence, failures and source provenance. Do not claim MIT licensing until owner approves after audit. Keep private laboratory data out of this repository.
+Work in the personal GitHub repository. Owner authorization is required before publishing new releases, modifying physical hardware, acquiring physical ROMs or attaching the known-good NetBSD image. The public source restoration was authorized on December 25, 2026.
 
-Follow the [HB style standard](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/STYLE-STANDARD.md): straightforward code, concise READMEs, and complete documentation where needed.
+Never download unauthorized ROMs or commit ROMs, firmware, private disk images or laboratory secrets. Use synthetic fixtures and disposable copies. Document verified hardware and emulator results separately; preserve evidence, failures and source provenance. Preserve original and third-party copyright notices and licensing terms. Do not add or claim a final project license until the owner approves the copyright holder and grant after audit.
 
-Scope: emulator, host packaging, guest compatibility and ROM tooling only. Native applications, physical hardware changes and qualification belong to HB Wayfarer. Use Wayfarer results as reference; do not duplicate its roadmap.
+Scope: emulator, host packaging, guest compatibility and ROM tooling only. Native applications, physical hardware changes and qualification belong to [HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer); do not duplicate its roadmap.
+
+Follow the straightforward Honey Badger style: concise README, practical user instructions, complete technical documentation and no unverified claims.

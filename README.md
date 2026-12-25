@@ -2,24 +2,31 @@
 
 *The journey continues.*
 
-HP Jornada 620LX emulator project, based on pinned SH3-Emu sources. Experimental; supply your own lawfully obtained ROM.
+Odyssey is James Temple's experimental HP 620LX emulator environment, built around [SH3-Emu](https://github.com/Gadgetoid/sh3-emu) at a verified source pin. The aim is to preserve and explore the Windows CE-era palmtop without requiring the original hardware for every session.
 
-## First Windows CE boot
+## Demonstrated so far
 
-December 11, 2026: a ROM extracted from my physical HP 620LX booted through the Windows CE setup wizard to the desktop on an Apple silicon Mac, using SH3-Emu.
+On December 11, 2026, a ROM acquired from the owner's physical HP 620LX booted through the Windows CE setup wizard to the desktop on an Apple silicon Mac.
 
 ![Windows CE desktop running in SH3-Emu](docs/images/first-windows-ce-desktop.png)
 
-The ROM is not included. Application and peripheral testing are still in progress.
+Attaching virtual Ethernet also allowed Pocket Internet Explorer to load Google and FrogFind's news page that day.
 
-### Internet access
+![Pocket Internet Explorer displaying FrogFind news on December 11, 2026](docs/images/first-internet-news.png)
 
-On the same day, attaching the emulator's virtual Ethernet card allowed Pocket Internet Explorer to load Google and FrogFind's news page, displaying recent headlines.
+These are specific historical demonstrations, not general claims of compatibility or safe modern Internet access. NetBSD boot in the emulator, Windows/Linux host qualification, application/peripheral coverage and independently reproduced physical extractor qualification remain open.
 
-![Pocket Internet Explorer displaying FrogNews on December 11, 2026](docs/images/first-internet-news.png)
+## Getting started
 
-[Emulator setup](emulator/README.md) | [ROM extractor](tools/romdump620/README.md) | [ROM policy](ROM_POLICY.md) | [Roadmap](docs/ROADMAP.md) | [Progress](PROGRESS.md)
+- [Setup, ROM validation and launching](emulator/README.md)
+- [ROM policy — bring your own](ROM_POLICY.md)
+- [Experimental physical extractor](tools/romdump620/README.md)
+- [Roadmap](docs/ROADMAP.md) · [Progress and evidence](PROGRESS.md) · [Provenance audit](docs/AUDIT.md)
 
-Physical Jornada development, Windows CE and NetBSD applications, hardware qualification and native toolchains belong to [HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer). Odyssey owns emulator compatibility, host packaging and ROM tooling needed for emulation. Physical ROM acquisition requires separate owner approval.
+Supply only a ROM you are legally entitled to use. No proprietary ROM, operating system, disk image or application is included. The launcher uses disposable copies of card images by default; their changes are discarded.
 
-MIT is proposed for original code, pending provenance review. Upstream licenses apply; no proprietary ROMs or disk images are distributed.
+For development on the physical HP 620LX, including NetBSD, native Windows CE applications and storage, see [HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer).
+
+## License and third-party terms
+
+The project source license is pending the owner's final approval; no implied grant is made. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the [provenance audit](docs/AUDIT.md). Upstream rights and screenshot exclusions are preserved.

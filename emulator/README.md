@@ -5,8 +5,8 @@ sources. Nothing is vendored and no ROM is included: the pinned upstream tree
 is fetched on demand, verified and built locally.
 
 The launcher targets the HP 620LX on a user-supplied ROM. macOS on Apple
-silicon is the first target; Linux and Windows (MSYS2 UCRT64) are supported by
-the same scripts.
+silicon is the demonstrated host. Linux and Windows (MSYS2 UCRT64) are target
+platforms for the scripts, but end-to-end qualification remains pending.
 
 ## What setup creates
 
@@ -119,10 +119,12 @@ ever read.
 
 ## Limitations
 
-- No real ROM, CE boot, NetBSD boot or hardware qualification is claimed. The
-  synthetic fixtures only exercise validation, argument handling and input
-  safety.
-- The windowed build needs SDL3, which is not installed by default.
+- A real owner-supplied 620LX ROM booted Windows CE to the desktop and browsed
+  two sites on Apple silicon on December 11, 2026. The [main README](../README.md)
+  records that demonstration. Synthetic fixtures still only exercise validation,
+  argument handling and input safety.
+- The windowed build needs SDL3. Do not expose the unsupported guest to sensitive
+  networks or use it for credentials or security-sensitive browsing.
 - Windows support follows upstream MSYS2 UCRT64 instructions and has not been
   exercised here.
 - NetBSD/hpcsh boot and physical hardware remain separate milestones; see

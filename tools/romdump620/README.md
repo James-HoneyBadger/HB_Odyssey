@@ -36,8 +36,9 @@ the target here.
   maps with `PAGE_READONLY | PAGE_NOCACHE | PAGE_PHYSICAL`.
 - There is no flash-write or erase path in the utility.
 - Output is opened with `CREATE_NEW`; an existing dump is never replaced.
-- If the card contains `hpcboot.exe`, `netbsd` or `netbsd.gen`, it warns that this looks like the
-  NetBSD boot card and asks again before writing.
+- If the card contains `hpcboot.exe`, `netbsd` or `netbsd.gen`, the current main-branch
+  implementation warns and asks again. This is **not a hard refusal**. Cancel if you
+  see that warning; never use the working NetBSD card. Hard refusal is a pending qualification item.
 - On any map/write/close failure the partial dump is deleted.
 - The NetBSD partition is not visible through CE's file API, but adding a 16 MB
   file to the FAT partition still changes that card.  Use a separate, disposable
@@ -161,8 +162,9 @@ mechanism, so it does not depend on that tool.
 
 ## Limitations
 
-- Not yet run on a physical 620LX; no CE runtime or ROM is available in this
-  workspace.
+- An owner-acquired physical ROM subsequently booted Windows CE in the emulator
+  (see the [project README](../../README.md)). The exact extractor build and physical
+  acquisition procedure have not been independently requalified in this repository.
 - If the 620LX's CE build rejects user-mode `VirtualCopy(PAGE_PHYSICAL)`, the
   utility reports a map failure and deletes the partial file.  A kernel-mode
   driver built with Platform Builder would be the next step; that is not

@@ -1,4 +1,6 @@
-# Tree audit, provenance and open licensing questions
+# Tree audit and provenance
+
+## Historical audit — December 7, 2026
 
 Work package 1 of the public kickoff. Scope: the tracked tree at
 `4644c7f` plus the emulator environment added on top of it. Nothing here is
@@ -92,7 +94,7 @@ CompactFlash path works.
 
 ## Unresolved licensing and ownership questions
 
-These are recorded, not resolved. They block publication, not local work.
+These were the original outstanding questions, recorded before the owner-authorized source restoration. See the dated follow-up below for current status.
 
 1. **Project licence.** MIT is proposed for independently authored code. The
    owner has not approved it, and the extractor's ownership/assignment history
@@ -121,3 +123,17 @@ These are recorded, not resolved. They block publication, not local work.
 - User-mode `VirtualCopy(PAGE_PHYSICAL)` support on the 620LX's CE build is
   unverified.
 - The windowed build needs SDL3, which is not installed on this host.
+
+## Follow-up audit — December 25, 2026
+
+Scope: restored main at `62f204d` (37 tracked files), its reachable history and the present documentation changes. The source inventory and historical author list were inspected; all commits on main have the same two James Temple/HB author identities. This does not independently establish legal assignment or ownership.
+
+- Compared the pinned SH3-Emu `src/core/machine.c` ROM-header routines and constants with Odyssey's Python validator and C scanner. Both use the upstream rules; retain Phil Howard's full MIT text and identify the affected source files, rather than claiming all code is independently authored.
+- Verified the MAME driver header names QUFB and BSD-3-Clause, and all four reference hash pairs match the driver. No ROM data or driver implementation is bundled. Retain the BSD notice for the reference data.
+- Compared NetBSD HPCBoot `memory.cpp` and `sh3/sh_mmu.cpp` with the CE mapping wrapper. Shared mapping API calls and parameter convention are documented; there is no identified wholesale copied HPCBoot implementation. Retain the upstream BSD-2-Clause notice conservatively.
+- The first-party launcher, tests, assembly/import glue, host scripts and documentation are recorded as project-authored. Separate fetched dependencies retain their own license, including SH3-Emu's bundled notices.
+- The historic screenshots are evidence of actual Windows CE boot and browsing, not part of the source-code license. No proprietary ROM, firmware or disk image appeared in tracked main history. The untracked linux/ research directory in the original checkout was not restored.
+- No matching typical private-key or common GitHub/AWS token patterns were found in the restored main history; this is a limited pattern check, not a guarantee.
+- Owner-approved copyright holder and final source license are a separate decision from public repository visibility. Preserve existing third-party grants and notices regardless of the decision.
+
+See [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) for source links and retained license texts. Physical safety and compatibility qualification are tracked separately in [ROADMAP.md](ROADMAP.md).

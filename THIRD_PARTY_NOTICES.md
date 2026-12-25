@@ -1,15 +1,9 @@
-# Third-party notices and provenance review
+# Third-party notices and scope
 
-- SH3-Emu (Gadgetoid): MIT, `Copyright (c) 2026 Phil Howard`. Pinned here at commit
-  `f9c35750d57b68c65bed8944481be23a9388eda3` and fetched by `emulator/setup.sh`,
-  not vendored; its `LICENSE` and `licences/` (`MIT-CERF.txt`, `Zlib-nanosvg.txt`)
-  stay in the fetched tree. Verify the pin in `emulator/pins.json` before use.
-- NetBSD: HPCBoot is a technical reference; review any reused code and applicable file-specific licenses.
-- MAME: public HP 620LX reference checksums (CRC32/SHA1 constants from the
-  BSD-3-Clause `hp620lx.cpp` driver) used for advisory validation. No MAME ROM
-  data is downloaded or stored; attribution wording needs a final check.
-- GCC and GNU binutils: external build tools; no toolchain binaries bundled.
-- Python, zlib, SDL3, libslirp and libcurl: external host dependencies, not bundled.
-- HP and Microsoft: proprietary firmware is excluded.
+- **SH3-Emu** — Copyright (c) 2026 Phil Howard, MIT ([upstream license](https://github.com/Gadgetoid/sh3-emu/blob/f9c35750d57b68c65bed8944481be23a9388eda3/LICENSE); [retained notice](LICENSES/SH3-EMU-MIT.txt)). Odyssey fetches the pinned upstream tree separately, retaining its LICENSE and licences/ directory. ROM-header validation in `tools/romdump620/verify_dump.py` and `romdump.c` follows the pinned `src/core/machine.c` rules; the MIT notice is retained for those adaptations. The PE test links against the separately fetched SH3 core.
+- **MAME HP 620LX driver** — QUFB, BSD-3-Clause ([source](https://github.com/mamedev/mame/blob/master/src/mame/hp/hp620lx.cpp); [retained notice](LICENSES/MAME-HP620LX-BSD-3-Clause.txt)). The four CRC32/SHA1 reference pairs in `verify_dump.py` match this driver. Only reference checksums, not the driver implementation or ROM data, are included.
+- **NetBSD HPCBoot** — Copyright (c) 2001, 2002 The NetBSD Foundation, Inc.; contributed by UCHIYAMA Yasushi, BSD-2-Clause ([memory.cpp](https://github.com/NetBSD/src/blob/trunk/sys/arch/hpc/stand/hpcboot/memory.cpp), [sh_mmu.cpp](https://github.com/NetBSD/src/blob/trunk/sys/arch/hpc/stand/hpcboot/sh3/sh_mmu.cpp); [retained notice](LICENSES/NETBSD-HPCBOOT-BSD-2-Clause.txt)). The CE physical mapping wrapper follows HPCBoot's documented API usage; the notice is included conservatively for that reference. NetBSD and HPCBoot binaries are not bundled.
+- **GCC and GNU binutils**, **Python**, **zlib**, **SDL3**, **libslirp**, **libcurl** — external tools or dependencies, not distributed with this repository. Their own license terms apply.
+- **HP and Microsoft** — product names, Windows CE and firmware remain subject to their respective rights. The two historical demonstration screenshots contain third-party software imagery and are excluded from any project source-code license. No firmware, ROM, guest disk image or proprietary application is distributed.
 
-Audit the copied extractor sources for ownership, third-party code and generated artifacts before selecting a final license or publishing. See [tree audit](docs/AUDIT.md).
+See [docs/AUDIT.md](docs/AUDIT.md) for the dated review. No upstream code, name, trademark, or proprietary material is relicensed by the project.

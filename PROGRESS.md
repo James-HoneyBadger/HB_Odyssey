@@ -1,7 +1,7 @@
 # Progress
 
 Work log for the public-edition kickoff (`.github/prompts/hb00-public-kickoff.prompt.md`).
-Local development only: no pushes, releases, hardware access or ROM downloads.
+The initial December 7 entry records the local-only research phase. Later entries record separately authorized results.
 
 ## 2026-12-07 — environment, launcher, tests
 
@@ -70,4 +70,12 @@ zlib and libslirp present, SDL3 absent.
 
 ## Project boundary
 
-Physical Jornada qualification is tracked in [HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer). Emulator guest boot and ROM extraction remain unverified.
+Physical Jornada qualification is tracked in [HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer). See the later evidence below for guest boot; the exact acquisition tool and physical qualification remain open.
+
+## 2026-12-11 — real guest demonstration
+
+The owner-supplied 620LX ROM reached the Windows CE desktop on Apple silicon. Virtual Ethernet subsequently enabled Pocket Internet Explorer to load Google and FrogFind news. Screenshots are linked in the [README](README.md). No ROM or disk image is distributed. These results do not establish broader compatibility.
+
+## 2026-12-25 — personal GitHub restoration
+
+The entire main-branch history was reconstructed from local Git objects and verified with git fsck. Both public repositories were restored with owner authorization. The Odyssey host suite passed 38 Python tests, the C host extractor test (0 failures, 256 map calls), and the standalone verifier self-test. No physical device or ROM was accessed in this validation.

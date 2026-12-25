@@ -15,5 +15,5 @@ network access or built emulator is needed. Emulator runs use a fake executable
 that records its arguments.
 
 The extractor's own tests live with it: `cd tools/romdump620 && make host_test`
-and `python3 verify_dump.py --selftest`.
+then `./host_test` and `python3 verify_dump.py --selftest`.
 

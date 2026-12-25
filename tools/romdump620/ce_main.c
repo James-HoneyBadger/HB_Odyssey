@@ -3,6 +3,9 @@
  *
  * Only coredll is imported.  The ROM is mapped read-only; the only writes
  * are to a new file on the CompactFlash card.
+ * HPCBoot mapping reference: Copyright (c) 2001, 2002 The NetBSD
+ * Foundation, Inc.; contributed by UCHIYAMA Yasushi (BSD-2-Clause).
+ * See LICENSES/NETBSD-HPCBOOT-BSD-2-Clause.txt in the project root.
  */
 #include "romdump.h"
 

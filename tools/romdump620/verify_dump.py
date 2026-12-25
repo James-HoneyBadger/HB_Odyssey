@@ -3,6 +3,8 @@
 
 Mirrors find_rom_header()/rom_header_at() in sh3-emu's src/core/machine.c,
 including the exact, normal and from-zero passes, and the 16 MB flash window.
+SH3-Emu-derived validation rules: Copyright (c) 2026 Phil Howard (MIT).
+See LICENSES/SH3-EMU-MIT.txt in the project root.
 """
 import argparse
 import hashlib
@@ -19,7 +21,8 @@ HEADER_SIZE = 0x54
 MIN_SPAN = 0x100000
 MAX_MODULES = 1024
 
-# Reference hashes from MAME's BSD-3-Clause hp620lx.cpp, not ROM data.  They
+# Reference hashes from MAME's BSD-3-Clause hp620lx.cpp (QUFB), not ROM data.
+# See LICENSES/MAME-HP620LX-BSD-3-Clause.txt in the project root. They
 # identify the four 4 MB chip halves; see
 # https://github.com/mamedev/mame/blob/master/src/mame/hp/hp620lx.cpp
 MAME620 = {

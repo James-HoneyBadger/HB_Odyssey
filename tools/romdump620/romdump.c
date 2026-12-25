@@ -28,6 +28,8 @@ kernel_address(rd_u32 address)
 /*
  * Match the header rule sh3emu uses, but only for a dump that starts at
  * physical 0: the header's load address must have a zero physical part.
+ * SH3-Emu-derived validation rules: Copyright (c) 2026 Phil Howard (MIT).
+ * See LICENSES/SH3-EMU-MIT.txt in the project root.
  */
 static int
 scan_header(const rd_u8 *p, rd_u32 len, rd_u32 base, rd_u32 total,
