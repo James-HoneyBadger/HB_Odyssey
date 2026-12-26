@@ -1,5 +1,9 @@
 # HB Odyssey
 
+<!-- hbu-portfolio-badges -->
+[![Host Checks](https://github.com/James-HoneyBadger/HB_Odyssey/actions/workflows/host-checks.yml/badge.svg?branch=main)](https://github.com/James-HoneyBadger/HB_Odyssey/actions/workflows/host-checks.yml) [![License](https://img.shields.io/github/license/James-HoneyBadger/HB_Odyssey)](https://github.com/James-HoneyBadger/HB_Odyssey/blob/main/LICENSE)
+<!-- /hbu-portfolio-badges -->
+
 [Project Wiki](https://github.com/James-HoneyBadger/HB_Odyssey/wiki)
 
 *The journey continues.*
