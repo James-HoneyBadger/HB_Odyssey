@@ -1,5 +1,7 @@
 # HB Odyssey
 
+[Project Wiki](https://github.com/James-HoneyBadger/HB_Odyssey/wiki)
+
 *The journey continues.*
 
 Odyssey is James Temple's experimental HP 620LX emulator environment, built around [SH3-Emu](https://github.com/Gadgetoid/sh3-emu) at a verified source pin. The aim is to preserve and explore the Windows CE-era palmtop without requiring the original hardware for every session.
